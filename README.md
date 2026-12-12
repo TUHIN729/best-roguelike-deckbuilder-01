@@ -3,6 +3,9 @@
 [![License](https://img.shields.io/github/license/TUHIN729/best-roguelike-deckbuilder-01)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/TUHIN729/best-roguelike-deckbuilder-01)](https://github.com/TUHIN729/best-roguelike-deckbuilder-01)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-roguelike%20deckbuilder%20bounty-f2a541)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/TUHIN729/best-roguelike-deckbuilder-01/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/TUHIN729/best-roguelike-deckbuilder-01/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original **roguelike deckbuilder** that runs offline in a desktop
 browser from static files — no build step, no network, no libraries.
